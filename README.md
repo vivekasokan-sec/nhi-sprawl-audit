@@ -2,6 +2,8 @@
 
 Offline audit of [non-human identity](docs/explained/non-human-identity.md) sprawl in Active Directory, AWS IAM, and Microsoft Entra exports.
 
+![Terminal demo: hostnames VIVEKA-DC, VIVEKA-WEB, and VIVEKA-CL1, then the sample audit](docs/demo/audit.gif)
+
 Authorized use: only run it on exports from systems you own or are explicitly authorized to assess. The tool reads the files you pass it. It does not connect to Active Directory, AWS, Microsoft Graph, or any other API.
 
 ## The problem
@@ -51,8 +53,6 @@ The same files at `--reference-time 2026-12-15T00:00:00Z` produce `findings=33 c
 Vivek A built a 3-machine lab: `VIVEKA-DC` (a Samba domain controller for `viveka.lab`), `VIVEKA-WEB` (an HTTP server), and `VIVEKA-CL1` (the client that exports the directory and runs this tool). On each machine, `hostname` prints that machine's name. That export produced 9 findings (`critical=1 high=3 medium=3 low=2`): 8 conditions planted on purpose, plus the built-in `krbtgt` account, which has a [service principal name](docs/explained/service-principal-name.md) and no owner. The lab could not plant a years-old password timestamp, because this Samba version refuses it. The synthetic samples still cover that rule. Rebuild steps are in [Lab setup](docs/lab-setup.md).
 
 Published AWS managed policies, downloaded at verify time and not stored: AdministratorAccess critical, IAMFullAccess high, PowerUserAccess high on the inline document and medium on the managed ARN.
-
-![Terminal demo: hostnames VIVEKA-DC, VIVEKA-WEB, and VIVEKA-CL1, then the sample audit](docs/demo/audit.gif)
 
 Sample report summary (`docs/sample-output/report.md`):
 
