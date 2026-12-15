@@ -58,7 +58,6 @@ def test_project_files_and_readme_lock_the_measurement() -> None:
     for name in ("LICENSE", "SECURITY.md", "CHANGELOG.md", "CONTRIBUTING.md", "README.md"):
         assert (ROOT / name).is_file(), name
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "Vivek Asokan" in readme
     assert "nhi-sprawl-audit evaluate --samples samples" in readme
     assert "detection_rate=1.0000" in readme
     assert "false_positive_rate=0.0000" in readme

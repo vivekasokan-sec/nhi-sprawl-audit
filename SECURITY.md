@@ -10,7 +10,7 @@ Authorized use: run it only on exports from systems you own or are explicitly au
 
 ## Reporting
 
-Report a vulnerability by opening a private security advisory on the repository, or by contacting the author, Vivek Asokan, through the contact published on that repository. Do not file a public issue that contains an export, a credential, a tenant identifier, or an account name from a real environment.
+Report a vulnerability by opening a private security advisory on the repository, or by contacting the maintainer through the contact published on that repository. Do not file a public issue that contains an export, a credential, a tenant identifier, or an account name from a real environment.
 
 Please include the version (`nhi-sprawl-audit --version`), the command line with paths removed, and a synthetic export that reproduces the problem.
 

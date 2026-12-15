@@ -48,9 +48,9 @@ limitation_cases=1
 limitation_mismatches=0
 ```
 
-The same files at `--reference-time 2026-12-15T00:00:00Z` produce `findings=33 critical=4 high=7 medium=17 low=5`. Those rates are agreement with labels written for these fake files. They are not a field false-positive rate. One labelled case, `svc-gpo-deny`, is left out of both rates because a Group Policy deny is not in the LDIF. More answers are in the [FAQ](docs/faq.md).
+The same files at `--reference-time 2026-12-15T00:00:00Z` produce `findings=33 critical=4 high=7 medium=17 low=5`. The labels were written for these synthetic files. One labelled case, `svc-gpo-deny`, is left out of both rates because a Group Policy deny is not in the LDIF. More answers are in the [FAQ](docs/faq.md).
 
-Vivek A built a 3-machine lab: `VIVEKA-DC` (a Samba domain controller for `viveka.lab`), `VIVEKA-WEB` (an HTTP server), and `VIVEKA-CL1` (the client that exports the directory and runs this tool). On each machine, `hostname` prints that machine's name. That export produced 9 findings (`critical=1 high=3 medium=3 low=2`): 8 conditions planted on purpose, plus the built-in `krbtgt` account, which has a [service principal name](docs/explained/service-principal-name.md) and no owner. The lab could not plant a years-old password timestamp, because this Samba version refuses it. The synthetic samples still cover that rule. Rebuild steps are in [Lab setup](docs/lab-setup.md).
+I built a 3-machine lab: `VIVEKA-DC` (a Samba domain controller for `viveka.lab`), `VIVEKA-WEB` (an HTTP server), and `VIVEKA-CL1` (the client that exports the directory and runs this tool). On each machine, `hostname` prints that machine's name. That export produced 9 findings (`critical=1 high=3 medium=3 low=2`): 8 conditions planted on purpose, plus the built-in `krbtgt` account, which has a [service principal name](docs/explained/service-principal-name.md) and no owner. The lab could not plant a years-old password timestamp, because this Samba version refuses it. The synthetic samples still cover that rule. Rebuild steps are in [Lab setup](docs/lab-setup.md).
 
 Published AWS managed policies, downloaded at verify time and not stored: AdministratorAccess critical, IAMFullAccess high, PowerUserAccess high on the inline document and medium on the managed ARN.
 
@@ -145,11 +145,9 @@ Reads exports that you already have (AD LDIF and CSV, AWS credential and authori
 
 [Prowler](https://github.com/prowler-cloud/prowler) (Apache-2.0), [Cloudsplaining](https://github.com/salesforce/cloudsplaining) (BSD-3-Clause), [PMapper](https://github.com/nccgroup/PMapper) (AGPL-3.0), [ROADtools](https://github.com/dirkjanm/ROADtools) (MIT), [AzureHound](https://github.com/SpecterOps/AzureHound) (GPL-3.0).
 
-Product and project names are trademarks of their owners. They are used only to say what this tool reads, writes or relates to. This project is not affiliated with or endorsed by them.
-
 ## Known limits
 
-- The `false_positive_rate=0.0000` figure above is agreement with the labelled samples. A production export will not look like that.
+- The `evaluate` figures above describe agreement with labels written for the synthetic samples. A production export will look different.
 - The tool does not read Group Policy user rights, so an interactive-logon deny that exists only in a GPO is invisible. See [Interactive logon](docs/explained/interactive-logon.md).
 - It does not compute effective cloud permissions. `s3:*` on `*` is not flagged. A permissions boundary is named in a warning and then ignored.
 - `lastLogonTimestamp` can be up to about 14 days behind. The default stale window is 90 days.
@@ -159,5 +157,3 @@ Product and project names are trademarks of their owners. They are used only to 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [CHANGELOG](CHANGELOG.md) · [CITATION](CITATION.cff) · [CONTRIBUTING](CONTRIBUTING.md) · [ROADMAP](ROADMAP.md) · [SECURITY](SECURITY.md)
-
-Built with AI assistance; designed, reviewed and validated by Vivek Asokan, security researcher and red teamer.

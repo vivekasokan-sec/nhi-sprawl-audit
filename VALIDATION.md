@@ -20,7 +20,7 @@ Docker is not installed. LocalStack was not run. No container was started. `VIVE
 
 ## Test lab
 
-Vivek A built a 3-machine lab: a domain controller, a web server, and a client. Each machine is a Linux network namespace on a bridge, plus its own hostname namespace. `hostname` inside the machine prints `VIVEKA-DC`, `VIVEKA-WEB`, or `VIVEKA-CL1`. The VM that runs the script keeps its own hostname. Addresses are from the documentation range 192.0.2.0/24 (RFC 5737). The lab password is generated into a mode-600 file, used for provisioning and the LDAPS bind, checked so that it does not appear in the export, and shredded at the end. It is not in this repository.
+I built a 3-machine lab: a domain controller, a web server, and a client. Each machine is a Linux network namespace on a bridge, plus its own hostname namespace. `hostname` inside the machine prints `VIVEKA-DC`, `VIVEKA-WEB`, or `VIVEKA-CL1`. The VM that runs the script keeps its own hostname. Addresses are from the documentation range 192.0.2.0/24 (RFC 5737). The lab password is generated into a mode-600 file, used for provisioning and the LDAPS bind, checked so that it does not appear in the export, and shredded at the end. It is not in this repository.
 
 ```mermaid
 flowchart LR

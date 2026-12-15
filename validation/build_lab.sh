@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build Vivek A's three-host lab and audit the directory export.
+# Build the three-host lab and audit the directory export.
 # Hosts: VIVEKA-DC (Samba AD domain controller), VIVEKA-WEB (HTTP server),
 # VIVEKA-CL1 (LDAP client). Each host is a network namespace plus its own
 # hostname namespace, so `hostname` inside the host prints that name.
