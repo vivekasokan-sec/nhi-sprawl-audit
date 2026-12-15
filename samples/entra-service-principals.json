@@ -1,0 +1,494 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#servicePrincipals",
+  "value": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "appId": "00000000-0000-4000-8000-000000000101",
+      "displayName": "sp-healthy",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000101"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000201",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "appId": "00000000-0000-4000-8000-000000000102",
+      "displayName": "sp-stale",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2024-01-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000102"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000202",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "appId": "00000000-0000-4000-8000-000000000103",
+      "displayName": "sp-never-rotated",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2024-01-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000103"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-01-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000203",
+          "secretText": null,
+          "startDateTime": "2024-01-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "appId": "00000000-0000-4000-8000-000000000104",
+      "displayName": "sp-long-lived",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2024-01-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000104"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-01-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000204",
+          "secretText": null,
+          "startDateTime": "2025-06-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "appId": "00000000-0000-4000-8000-000000000105",
+      "displayName": "sp-no-expiry",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000105"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2299-12-31T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000205",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "appId": "00000000-0000-4000-8000-000000000106",
+      "displayName": "sp-ownerless",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000106"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000206",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "appId": "00000000-0000-4000-8000-000000000107",
+      "displayName": "sp-no-owners-property",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000107"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000207",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "appId": "00000000-0000-4000-8000-000000000108",
+      "displayName": "sp-global-admin",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000108"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000208",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ],
+      "memberOf": [
+        {
+          "@odata.type": "#microsoft.graph.directoryRole",
+          "id": "00000000-0000-4000-8000-000000000181",
+          "displayName": "Global Administrator",
+          "roleTemplateId": "62e90394-69f5-4237-9190-012177145e10"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "appId": "00000000-0000-4000-8000-000000000109",
+      "displayName": "sp-graph-admin",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000109"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000209",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [
+        {
+          "id": "00000000-0000-4000-8000-000000000309",
+          "appRoleId": "19dbc75e-c2e2-444c-a770-ec69d8559fc7",
+          "createdDateTime": "2026-06-01T00:00:00Z",
+          "principalDisplayName": "synthetic",
+          "principalId": "00000000-0000-4000-8000-000000000009",
+          "principalType": "ServicePrincipal",
+          "resourceDisplayName": "Microsoft Graph",
+          "resourceId": "00000000-0000-4000-8000-000000000180"
+        }
+      ],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "appId": "00000000-0000-4000-8000-000000000110",
+      "displayName": "sp-custom-role",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000110"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000210",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [
+        {
+          "id": "00000000-0000-4000-8000-000000000310",
+          "appRoleId": "aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee",
+          "createdDateTime": "2026-06-01T00:00:00Z",
+          "principalDisplayName": "synthetic",
+          "principalId": "00000000-0000-4000-8000-000000000010",
+          "principalType": "ServicePrincipal",
+          "resourceDisplayName": "Reports API",
+          "resourceId": "00000000-0000-4000-8000-000000000180"
+        }
+      ],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "appId": "00000000-0000-4000-8000-000000000111",
+      "displayName": "sp-disabled",
+      "accountEnabled": false,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2024-01-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000111"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000211",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "appId": "00000000-0000-4000-8000-000000000112",
+      "displayName": "sp-unknown-signin",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000112"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000212",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "appId": "00000000-0000-4000-8000-000000000113",
+      "displayName": "sp-managed",
+      "accountEnabled": true,
+      "servicePrincipalType": "ManagedIdentity",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000113"
+      ],
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "appId": "00000000-0000-4000-8000-000000000114",
+      "displayName": "sp-reader",
+      "accountEnabled": true,
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "00000000-0000-4000-8000-000000000900",
+      "createdDateTime": "2026-06-01T00:00:00Z",
+      "signInAudience": "AzureADMyOrg",
+      "servicePrincipalNames": [
+        "00000000-0000-4000-8000-000000000114"
+      ],
+      "passwordCredentials": [
+        {
+          "customKeyIdentifier": null,
+          "displayName": "synthetic-secret",
+          "endDateTime": "2027-11-01T00:00:00Z",
+          "hint": null,
+          "keyId": "00000000-0000-4000-8000-000000000214",
+          "secretText": null,
+          "startDateTime": "2026-11-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "appRoleAssignments": [],
+      "owners": [
+        {
+          "@odata.type": "#microsoft.graph.user",
+          "id": "00000000-0000-4000-8000-000000000170",
+          "displayName": "Vivek A",
+          "userPrincipalName": "viveka.admin@viveka.lab"
+        }
+      ],
+      "memberOf": [
+        {
+          "@odata.type": "#microsoft.graph.directoryRole",
+          "id": "00000000-0000-4000-8000-000000000182",
+          "displayName": "Global Reader",
+          "roleTemplateId": "f2ef992c-3afb-46b9-b7cf-a126ee74c451"
+        }
+      ]
+    }
+  ]
+}

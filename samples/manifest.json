@@ -1,0 +1,576 @@
+{
+  "reference_time": "2026-12-15T00:00:00Z",
+  "stale_days": 90,
+  "rotation_days": 90,
+  "creation_skew_hours": 24,
+  "max_secret_lifetime_days": 730,
+  "inputs": {
+    "ad_csv": [
+      "ad-users.csv"
+    ],
+    "ad_ldif": [
+      "ad-directory.ldif"
+    ],
+    "aws_credential_report": [
+      "aws-credential-report.csv"
+    ],
+    "aws_authorization_details": [
+      "aws-authorization-details.json"
+    ],
+    "entra_service_principals": [
+      "entra-service-principals.json"
+    ],
+    "entra_signin_activities": [
+      "entra-signin-activities.json"
+    ]
+  },
+  "cases": [
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svc-gpo-deny",
+      "credential": "",
+      "expect": "finding",
+      "counts": false,
+      "limitation": "The scenario says a GPO denies interactive logon. userWorkstations is empty and GPO user rights are not in the LDIF, so v0.1 reports the account."
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svc-kerb",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "00000000-0000-4000-8000-000000000004",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000204",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "arn:aws:iam::123456789012:user/legacy-reader",
+      "credential": "access_key_1",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "svc-long-lived",
+      "credential": "password",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "00000000-0000-4000-8000-000000000003",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000203",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "arn:aws:iam::123456789012:user/ci-deploy",
+      "credential": "access_key_1",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "arn:aws:iam::123456789012:user/svc-cert",
+      "credential": "cert_1",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "svc-kerb",
+      "credential": "password",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "00000000-0000-4000-8000-000000000009",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:role/power-role",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:role/wildcard-role",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:user/app-admin",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "00000000-0000-4000-8000-000000000006",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "arn:aws:iam::123456789012:user/app-admin",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "svc-ownerless",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "00000000-0000-4000-8000-000000000003",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000203",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "00000000-0000-4000-8000-000000000005",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000205",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "arn:aws:iam::123456789012:user/console-user",
+      "credential": "password",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "svc-ldif-stale",
+      "credential": "password",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "svc-never-expire",
+      "credential": "password",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "00000000-0000-4000-8000-000000000008",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "app-sql",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "arn:aws:iam::123456789012:user/app-admin",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "gmsa-backup$",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "svc-kerb",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "app-sql",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "svc-kerb",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "00000000-0000-4000-8000-000000000002",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "arn:aws:iam::123456789012:role/stale-role",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "arn:aws:iam::123456789012:user/legacy-reader",
+      "credential": "access_key_1",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "svc-ldif-stale",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "svc-stale",
+      "credential": "",
+      "expect": "finding",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "svc-healthy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "arn:aws:iam::123456789012:user/ci-deploy",
+      "credential": "access_key_1",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "arn:aws:iam::123456789012:role/young-role",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "00000000-0000-4000-8000-000000000012",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "00000000-0000-4000-8000-000000000011",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "arn:aws:iam::123456789012:root",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-STALE-UNUSED",
+      "identity_id": "svc-disabled",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "svc-healthy",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "arn:aws:iam::123456789012:user/app-admin",
+      "credential": "access_key_1",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "00000000-0000-4000-8000-000000000004",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000204",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-NEVER-ROTATED",
+      "identity_id": "gmsa-backup$",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "svc-kerb",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "svc-healthy",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-LONG-LIVED-SECRET",
+      "identity_id": "arn:aws:iam::123456789012:user/ci-deploy",
+      "credential": "access_key_1",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "svc-healthy",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "arn:aws:iam::123456789012:user/console-rotating",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "arn:aws:iam::123456789012:root",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "00000000-0000-4000-8000-000000000001",
+      "credential": "password_credential:00000000-0000-4000-8000-000000000201",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PASSWORD-NEVER-EXPIRES",
+      "identity_id": "gmsa-backup$",
+      "credential": "password",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "svc-healthy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "arn:aws:iam::123456789012:user/audit-bot",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "00000000-0000-4000-8000-000000000014",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "svetlana",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "arn:aws:iam::123456789012:user/scoped-user",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "svc-almost",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-PRIVILEGED-GROUP",
+      "identity_id": "svc-admincount",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "svc-stale",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "gmsa-backup$",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "svetlana",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-SPN-ON-PRIVILEGED",
+      "identity_id": "svc-almost",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svc-healthy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svc-smartcard",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "gmsa-backup$",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svc-disabled",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-INTERACTIVE-SERVICE-ACCOUNT",
+      "identity_id": "svetlana",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "svc-healthy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "arn:aws:iam::123456789012:user/ci-deploy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "00000000-0000-4000-8000-000000000001",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "00000000-0000-4000-8000-000000000007",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OWNERLESS",
+      "identity_id": "svetlana",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:user/scoped-user",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "00000000-0000-4000-8000-000000000010",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:root",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:user/audit-bot",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    },
+    {
+      "rule_id": "NHI-OVERBROAD-PERMISSION",
+      "identity_id": "arn:aws:iam::123456789012:user/ci-deploy",
+      "credential": "",
+      "expect": "absent",
+      "counts": true
+    }
+  ]
+}

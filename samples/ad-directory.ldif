@@ -1,0 +1,44 @@
+version: 1
+dn: CN=svc-ldif-stale,OU=Service Accounts,DC=viveka,DC=lab
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: svc-ldif-stale
+sAMAccountName: svc-ldif-stale
+userAccountControl: 66048
+whenCreated: 20240601000000.0Z
+pwdLastSet: 134379648000000000
+lastLogonTimestamp: 134116992000000000
+servicePrincipalName: HTTP/ldif-stale.viveka.lab
+memberOf: CN=App Readers,OU=Groups,DC=viveka,DC=lab
+userWorkstations: LDIFHOST1
+managedBy: CN=Vivek A,OU=People,DC=viveka,DC=lab
+
+dn: CN=svc-ldif-clean,OU=Service Accounts,OU=Example,DC=example,
+ DC=invalid
+objectClass: top
+objectClass: user
+cn: svc-ldif-clean
+sAMAccountName: svc-ldif-clean
+userAccountControl: 512
+whenCreated: 20250601000000.0Z
+pwdLastSet: 134396064000000000
+lastLogonTimestamp: 134405568000000000
+servicePrincipalName: HTTP/ldif-clean.viveka.lab
+memberOf: CN=App Readers,OU=Groups,DC=viveka,DC=lab
+userWorkstations: LDIFHOST2
+managedBy: CN=Vivek A,OU=People,DC=viveka,DC=lab
+description:: U3ludGhldGljIGZpeHR1cmUgYWNjb3VudA==
+
+dn: CN=svc-gpo-deny,OU=Service Accounts,DC=viveka,DC=lab
+objectClass: user
+cn: svc-gpo-deny
+sAMAccountName: svc-gpo-deny
+userAccountControl: 512
+whenCreated: 20250601000000.0Z
+pwdLastSet: 134379648000000000
+lastLogonTimestamp: 134405568000000000
+servicePrincipalName: HTTP/gpo-deny.viveka.lab
+memberOf: CN=App Readers,OU=Groups,DC=viveka,DC=lab
+managedBy: CN=Vivek A,OU=People,DC=viveka,DC=lab

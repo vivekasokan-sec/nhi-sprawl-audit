@@ -1,0 +1,2 @@
+SamAccountName,WhenCreated,PasswordLastSet,LastLogonDate,ServicePrincipalName,LogonWorkstations,ManagedBy
+svc-baddate,not-a-date,2026-11-20T00:00:00Z,2026-12-01T00:00:00Z,HTTP/bad.viveka.lab,APPHOST01,CN=Vivek A,OU=People,DC=viveka,DC=lab

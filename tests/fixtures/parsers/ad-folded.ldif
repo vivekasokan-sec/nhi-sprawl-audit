@@ -1,0 +1,14 @@
+dn: CN=svc-folded,OU=Service Accounts,DC=example,
+ DC=invalid
+objectClass: user
+cn: svc-folded
+sAMAccountName: svc-folded
+userAccountControl: 512
+whenCreated: 20250601000000.0Z
+pwdLastSet: 134396064000000000
+lastLogonTimestamp: 134405568000000000
+servicePrincipalName: HTTP/folded.viveka.lab
+userWorkstations: FOLDHOST1
+managedBy: CN=Vivek A,OU=People,DC=viveka,DC=lab
+objectSid:: /w==
+description:: U3ludGhldGljIGZpeHR1cmUgYWNjb3VudA==

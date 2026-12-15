@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: nhi-sprawl-audit
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - family-names: Asokan
+    given-names: Vivek
+version: 0.1.0
+date-released: 2026-12-15
+license: MIT
+url: https://github.com/vivekasokan-sec/nhi-sprawl-audit
+repository-code: https://github.com/vivekasokan-sec/nhi-sprawl-audit
+abstract: >-
+  Offline audit of non-human identity sprawl in Active Directory,
+  AWS IAM, and Microsoft Entra exports.

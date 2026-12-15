@@ -1,0 +1,5 @@
+dn: CN=svc-bad,OU=Service Accounts,DC=viveka,DC=lab
+objectClass: user
+sAMAccountName: svc-bad
+userAccountControl: 512
+description:: A

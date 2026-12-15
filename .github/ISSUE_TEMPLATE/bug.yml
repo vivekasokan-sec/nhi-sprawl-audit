@@ -1,0 +1,25 @@
+name: Bug
+description: A parse error, a crash, or a report that does not match the documented rule.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the version from `nhi-sprawl-audit --version` and the command with paths removed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Synthetic fixture
+      description: Replace every real name, ARN, object id, and secret before you paste it. Do not attach a live export.
+    validations:
+      required: true

@@ -1,0 +1,25 @@
+name: False positive
+description: A finding that fired on an account that should have been quiet, with a synthetic export.
+title: "False positive: "
+labels: [false-positive]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule id
+      placeholder: NHI-STALE-UNUSED
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this should not be a finding
+      description: Point at the field in the export that the rule misread. Do not include a real tenant, account id, or secret.
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Synthetic fixture
+    validations:
+      required: true

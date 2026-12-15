@@ -1,0 +1,422 @@
+{
+  "AccountAlias": "viveka-lab",
+  "UserDetailList": [
+    {
+      "Path": "/",
+      "UserName": "ci-deploy",
+      "UserId": "AIDAEXAMPLECI-DEPLO",
+      "Arn": "arn:aws:iam::123456789012:user/ci-deploy",
+      "CreateDate": "2024-01-01T00:00:00+00:00",
+      "UserPolicyList": [
+        {
+          "PolicyName": "ReadReports",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:GetObject",
+                "Resource": "arn:aws:s3:::viveka-lab-reports/reports/*"
+              }
+            ]
+          }
+        }
+      ],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "legacy-reader",
+      "UserId": "AIDAEXAMPLELEGACY-R",
+      "Arn": "arn:aws:iam::123456789012:user/legacy-reader",
+      "CreateDate": "2023-01-01T00:00:00+00:00",
+      "UserPolicyList": [
+        {
+          "PolicyName": "ReadReports",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:GetObject",
+                "Resource": "arn:aws:s3:::viveka-lab-reports/reports/*"
+              }
+            ]
+          }
+        }
+      ],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "console-user",
+      "UserId": "AIDAEXAMPLECONSOLE-",
+      "Arn": "arn:aws:iam::123456789012:user/console-user",
+      "CreateDate": "2024-06-01T00:00:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "console-rotating",
+      "UserId": "AIDAEXAMPLECONSOLE-",
+      "Arn": "arn:aws:iam::123456789012:user/console-rotating",
+      "CreateDate": "2024-06-01T00:00:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "app-admin",
+      "UserId": "AIDAEXAMPLEAPP-ADMI",
+      "Arn": "arn:aws:iam::123456789012:user/app-admin",
+      "CreateDate": "2026-11-01T00:00:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Admins"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": []
+    },
+    {
+      "Path": "/",
+      "UserName": "scoped-user",
+      "UserId": "AIDAEXAMPLESCOPED-U",
+      "Arn": "arn:aws:iam::123456789012:user/scoped-user",
+      "CreateDate": "2026-06-01T00:00:00+00:00",
+      "UserPolicyList": [
+        {
+          "PolicyName": "BucketStar",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "audit-bot",
+      "UserId": "AIDAEXAMPLEAUDIT-BO",
+      "Arn": "arn:aws:iam::123456789012:user/audit-bot",
+      "CreateDate": "2026-06-01T00:00:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Administrators-readonly"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "svc-cert",
+      "UserId": "AIDAEXAMPLESVC-CERT",
+      "Arn": "arn:aws:iam::123456789012:user/svc-cert",
+      "CreateDate": "2024-01-01T00:00:00+00:00",
+      "UserPolicyList": [
+        {
+          "PolicyName": "ReadReports",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:GetObject",
+                "Resource": "arn:aws:s3:::viveka-lab-reports/reports/*"
+              }
+            ]
+          }
+        }
+      ],
+      "GroupList": [],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ]
+    }
+  ],
+  "GroupDetailList": [
+    {
+      "Path": "/",
+      "GroupName": "Admins",
+      "GroupId": "AGPAEXAMPLEADMIN0001",
+      "Arn": "arn:aws:iam::123456789012:group/Admins",
+      "CreateDate": "2020-01-01T00:00:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "GroupName": "Administrators-readonly",
+      "GroupId": "AGPAEXAMPLEREAD00001",
+      "Arn": "arn:aws:iam::123456789012:group/Administrators-readonly",
+      "CreateDate": "2020-01-01T00:00:00+00:00",
+      "GroupPolicyList": [
+        {
+          "PolicyName": "ListBucket",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:ListBucket",
+                "Resource": "arn:aws:s3:::example-bucket"
+              }
+            ]
+          }
+        }
+      ],
+      "AttachedManagedPolicies": []
+    }
+  ],
+  "RoleDetailList": [
+    {
+      "Path": "/",
+      "RoleName": "wildcard-role",
+      "RoleId": "AROAEXAMPLEWILDCARD",
+      "Arn": "arn:aws:iam::123456789012:role/wildcard-role",
+      "CreateDate": "2026-06-01T00:00:00+00:00",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "RolePolicyList": [
+        {
+          "PolicyName": "AdminStar",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ],
+      "RoleLastUsed": {
+        "LastUsedDate": "2026-12-10T00:00:00+00:00",
+        "Region": "us-east-1"
+      }
+    },
+    {
+      "Path": "/",
+      "RoleName": "stale-role",
+      "RoleId": "AROAEXAMPLESTALE-RO",
+      "Arn": "arn:aws:iam::123456789012:role/stale-role",
+      "CreateDate": "2025-01-01T00:00:00+00:00",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "RolePolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadReports",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/ReadReports"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ],
+      "RoleLastUsed": {
+        "LastUsedDate": "2025-06-01T00:00:00+00:00",
+        "Region": "us-east-1"
+      }
+    },
+    {
+      "Path": "/",
+      "RoleName": "power-role",
+      "RoleId": "AROAEXAMPLEPOWER-RO",
+      "Arn": "arn:aws:iam::123456789012:role/power-role",
+      "CreateDate": "2026-06-01T00:00:00+00:00",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "RolePolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "PowerUserAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/PowerUserAccess"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ],
+      "RoleLastUsed": {
+        "LastUsedDate": "2026-12-01T00:00:00+00:00",
+        "Region": "us-east-1"
+      }
+    },
+    {
+      "Path": "/",
+      "RoleName": "young-role",
+      "RoleId": "AROAEXAMPLEYOUNG-RO",
+      "Arn": "arn:aws:iam::123456789012:role/young-role",
+      "CreateDate": "2026-12-01T00:00:00+00:00",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "RolePolicyList": [
+        {
+          "PolicyName": "ReadReports",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:GetObject",
+                "Resource": "arn:aws:s3:::viveka-lab-reports/reports/*"
+              }
+            ]
+          }
+        }
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "Owner",
+          "Value": "Vivek A"
+        }
+      ],
+      "RoleLastUsed": {
+        "LastUsedDate": null,
+        "Region": null
+      }
+    }
+  ],
+  "Policies": [
+    {
+      "PolicyName": "ReadReports",
+      "PolicyId": "ANPAEXAMPLEREPORTS001",
+      "Arn": "arn:aws:iam::123456789012:policy/ReadReports",
+      "Path": "/",
+      "DefaultVersionId": "v1",
+      "AttachmentCount": 1,
+      "IsAttachable": true,
+      "CreateDate": "2024-01-01T00:00:00+00:00",
+      "UpdateDate": "2024-01-01T00:00:00+00:00",
+      "PolicyVersionList": [
+        {
+          "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:GetObject",
+                "Resource": "arn:aws:s3:::viveka-lab-reports/reports/*"
+              }
+            ]
+          },
+          "VersionId": "v1",
+          "IsDefaultVersion": true,
+          "CreateDate": "2024-01-01T00:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "IsTruncated": false
+}

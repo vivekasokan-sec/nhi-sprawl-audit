@@ -1,0 +1,25 @@
+name: Feature request
+description: A change to the offline audit. Live API clients are out of scope for 0.1.
+title: "Feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem this solves
+    validations:
+      required: true
+  - type: textarea
+    id: export
+    attributes:
+      label: Which export would carry the evidence
+      description: Name the file format. If the evidence is not in an export this tool can read, say so.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This stays offline. It does not add a live directory, IAM, or Graph client.
+          required: true
