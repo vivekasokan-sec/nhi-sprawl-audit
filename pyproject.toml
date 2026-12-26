@@ -28,7 +28,7 @@ Homepage = "https://github.com/vivekasokan-sec/nhi-sprawl-audit"
 Repository = "https://github.com/vivekasokan-sec/nhi-sprawl-audit"
 
 [project.optional-dependencies]
-dev = ["pytest==9.2.0", "mypy==2.4.1", "ruff==0.17.7"]
+dev = ["pytest==9.2.0", "mypy==2.5.0", "ruff==0.17.7"]
 
 [project.scripts]
 nhi-sprawl-audit = "nhi_sprawl_audit.cli:main"
