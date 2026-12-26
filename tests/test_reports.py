@@ -44,7 +44,7 @@ def test_sample_reports_are_sarif_2_1_0(tmp_path: Path) -> None:
     assert first["level"] in {"error", "warning", "note"}
     assert "authorized to assess" in by_name["report.md"]
     payload = json.loads(by_name["report.json"])
-    assert payload["tool"]["version"] == "0.1.0"
+    assert payload["tool"]["version"] == "0.1.1"
     assert SECRET not in by_name["report.json"]
 
 

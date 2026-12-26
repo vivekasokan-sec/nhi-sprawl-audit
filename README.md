@@ -88,7 +88,7 @@ nhi-sprawl-audit --version
 Expected output:
 
 ```text
-nhi-sprawl-audit 0.1.0
+nhi-sprawl-audit 0.1.1
 ```
 
 4. Run the audit at the fixed clock the samples were labelled with:

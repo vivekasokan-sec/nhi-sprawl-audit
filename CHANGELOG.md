@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.1 - 2026-12-26
+
+- Updated the development dependencies `ruff` to 0.17.8 and `mypy` to 2.5.0.
+
 Documentation and licence notices. The README now leads with the problem, why it matters, the gap, and the measured results. `NOTICE` and `THIRD_PARTY.md` credit the OWASP Non-Human Identities Top 10 (CC BY-SA 4.0) and reproduce the MITRE ATT&CK and CWE notices. Those files ship in the sdist and the wheel. `make verify` no longer installs packages; use `make install`.
 
 ## 0.1.0 — 2026-12-15

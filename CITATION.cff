@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: Asokan
     given-names: Vivek
-version: 0.1.0
-date-released: 2026-12-15
+version: 0.1.1
+date-released: "2026-12-26"
 license: MIT
 url: https://github.com/vivekasokan-sec/nhi-sprawl-audit
 repository-code: https://github.com/vivekasokan-sec/nhi-sprawl-audit

@@ -54,7 +54,7 @@ def test_framework_ids_are_the_verified_set() -> None:
 
 
 def test_project_files_and_readme_lock_the_measurement() -> None:
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
     for name in ("LICENSE", "SECURITY.md", "CHANGELOG.md", "CONTRIBUTING.md", "README.md"):
         assert (ROOT / name).is_file(), name
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
